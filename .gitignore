@@ -1,0 +1,25 @@
+backend/.venv/
+backend/*.db
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+node_modules/
+dist/
+build/
+
+*.db
+*.sqlite
+*.sqlite3
+
+.DS_Storegit init
